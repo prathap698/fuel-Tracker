@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0f1220;
+  color: #e6e8f0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+h2 {
+  margin: 0 0 20px;
+  font-size: 26px;
+}
+
+/* Summary cards */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.card {
+  flex: 1 1 180px;
+  background: #1a1f35;
+  border: 1px solid #2c3352;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.card-label {
+  font-size: 12px;
+  opacity: 0.7;
+  margin-bottom: 6px;
+}
+
+.card-value {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Forms */
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+input,
+select {
+  padding: 8px 10px;
+  border: 1px solid #3a4170;
+  border-radius: 8px;
+  background: #151a2e;
+  color: #e6e8f0;
+  font-size: 14px;
+  min-width: 140px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #4f6bff;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3d57e0;
+}
+
+/* Table */
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #1a1f35;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #2c3352;
+}
+
+th {
+  background: #232a48;
+  font-size: 14px;
+}
+
+td button {
+  padding: 6px 10px;
+  margin: 2px;
+}
+
+td button:last-child {
+  background: #d9534f;
+}
+
+td button:last-child:hover {
+  background: #c9302c;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .cards .card {
+    flex: 1 1 100%;
+  }
+  input,
+  select {
+    min-width: 100%;
+  }
+}
